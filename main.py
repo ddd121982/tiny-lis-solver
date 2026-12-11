@@ -1,3 +1,4 @@
+# LIS length per case: patience sorting with bisect (strictly increasing).
 import os,bisect as b
 i=os.listdir('/input')[0]
 t=open('/input/'+i,'rb').read().split()
